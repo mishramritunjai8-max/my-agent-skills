@@ -1,123 +1,488 @@
-Premium Frontend Designer
-Research first. Design with intention. Build distinctive websites.
+# 🎨 Premium Frontend Designer
 
-A reusable Agent Skill for OpenAI Codex and Google Antigravity that makes frontend development follow a professional UI/UX design process instead of falling back on predictable AI-generated templates.
+### Research First. Design with Intention. Build Beyond Templates.
 
-[View the skill](./premium-frontend-designer/SKILL.md) · Quick start · Manual installation · Usage
-Why this skill?
-A short prompt such as “Create a professional website” can produce a familiar combination of generic typography, purple-blue gradients, identical feature cards and decorative animations. This skill directs the agent to research the project's industry, compare design directions, establish a purposeful visual system and test the implementation before calling it complete.
-What it does
-- Researches relevant websites, typography, CSS palettes, icon libraries and motion techniques before implementation.
-- Chooses fonts and color combinations that suit the brand, audience, accessibility needs and licensing constraints.
-- Designs original layouts, navigation systems, iconography and SVG symbols where appropriate.
-- Avoids automatic use of generic gradients, three-card sections, floating navigation, excessive rounding, glassmorphism and fade-up effects.
-- Evaluates CSS, Motion, GSAP, Three.js and other suitable approaches for requested scroll effects and 3D experiences.
-- Requires honest content, responsive layouts, keyboard accessibility, reduced-motion alternatives and performance checks.
-- Preserves existing application functionality and reports what was actually tested.
-Quick start
-Option 1 — One-command installation (recommended)
-Requirements: Node.js with npx, Git, an internet connection, and Codex or Antigravity installed. On Windows, open Command Prompt (CMD) by pressing Win + R, typing cmd, and pressing Enter. On macOS or Linux, open Terminal.
+![Codex](https://img.shields.io/badge/OpenAI-Codex-black)
+![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4)
+![Agent Skills](https://img.shields.io/badge/Agent-Skills-8B5CF6)
+![Version](https://img.shields.io/badge/Version-1.0-orange)
+![Cost](https://img.shields.io/badge/Skill-Free-success)
+
+## 📌 Overview
+
+Premium Frontend Designer is a reusable Agent Skill built to transform AI coding agents into research-driven UI/UX designers before they begin writing frontend code.
+
+Most AI-generated websites rely on predictable fonts, repetitive layouts, generic gradients, standard icons and unnecessary animations.
+
+This skill is designed to change that.
+
+It instructs AI agents to research professional design references, select appropriate typography, develop distinctive color palettes, create purposeful animations and build industry-specific frontend experiences.
+
+One skill. Multiple platforms. Better design decisions.
+
+---
+
+## ✨ Key Features
+
+- Mandatory design research before frontend development.
+- Industry-specific typography and color selection.
+- Premium navigation and original page layouts.
+- Research-driven icon selection.
+- Custom SVG icon generation when appropriate.
+- Interactive 3D and scroll-based animations.
+- Responsive desktop, tablet and mobile layouts.
+- Accessibility and performance testing.
+- Production-oriented quality control.
+- Preference for free and legally usable resources.
+- Compatible with OpenAI Codex and Google Antigravity.
+- No additional API key required by the skill itself.
+
+---
+
+## 🚀 Quick Installation
+
+### Method 1 — Install Using a Single Command
+
+Make sure Node.js is installed on your computer.
+
+Download Node.js from:
+https://nodejs.org/
+
+Open Command Prompt, Terminal or your IDE terminal and run:
+
+```bash
 npx skills add mishramritunjai8-max/my-agent-skills --skill premium-frontend-designer -g
-Review the installer prompts, select Codex and/or Antigravity, and confirm the installation. If npx asks to download the Skills CLI package, review and confirm that prompt too. The -g flag makes the skill available across projects. No PowerShell is required.
+```
 
-To target the two agents directly:
-npx skills add mishramritunjai8-max/my-agent-skills --skill premium-frontend-designer -g -a codex -a antigravity
-To install for only the current project, run this from the project directory instead:
-npx skills add mishramritunjai8-max/my-agent-skills --skill premium-frontend-designer -a codex -a antigravity
-Verify a global CLI installation:
-npx skills list -g
-Then start a new conversation in your coding agent. If the skill is not visible, restart the application and check its skill selector. For standalone Antigravity IDE, see the global directory fallback below if the installer does not register it.
-Option 2 — Install directly inside Codex
-If your Codex installation includes the built-in skill installer, enter the following in the Codex chat, not in CMD:
-$skill-installer Install the premium-frontend-designer skill from https://github.com/mishramritunjai8-max/my-agent-skills/tree/main/premium-frontend-designer
-Review the download/install request. Start a new conversation or restart Codex if necessary. Select the newly installed skill using $ or /skills in supported Codex interfaces.
-Manual installation (no terminal required)
+Select Codex, Antigravity or your desired supported agent when prompted.
+
+The `-g` flag installs the skill globally, making it available across projects.
+
+Restart your coding agent if the skill does not appear immediately.
+
+---
+
+## 🤖 Installation in OpenAI Codex
+
+### Direct Installation
+
+Open Codex and enter the following prompt in its chat box:
+
+```text
+$skill-installer Install the skill from https://github.com/mishramritunjai8-max/my-agent-skills/tree/main/premium-frontend-designer
+```
+
+Restart Codex after installation if needed.
+
+### Activate the Skill
+
+```text
+$premium-frontend-designer
+```
+
+### Example Prompt
+
+```text
+$premium-frontend-designer
+
+Create a premium professional landing page for my startup.
+
+Conduct industry-specific design research before writing code.
+Select distinctive typography, a suitable color palette,
+original layouts and purposeful animations.
+
+Follow all instructions defined in the skill.
+```
+
+---
+
+## 🌐 Installation in Google Antigravity
+
+Run the following command in your IDE terminal or Command Prompt:
+
+```bash
+npx skills add mishramritunjai8-max/my-agent-skills --skill premium-frontend-designer -g
+```
+
+Select Antigravity when prompted.
+
+Open Antigravity and verify that the skill appears in its Skills or Customizations section.
+
+### Activate the Skill
+
+Enter the following in the Antigravity chat box:
+
+```text
+/premium-frontend-designer
+```
+
+### Example Prompt
+
+```text
+/premium-frontend-designer
+
+Design and develop a distinctive frontend for my project.
+
+Research professional websites, premium fonts, icons,
+color combinations and animation libraries before
+starting implementation.
+
+Avoid generic AI-generated design patterns.
+```
+
+---
+
+## 📥 Method 2 — Manual Installation
+
+No terminal commands are required.
+
 1. Open this GitHub repository.
-2. Click Code → Download ZIP and extract the downloaded ZIP file.
-3. Copy the entire premium-frontend-designer folder, including its SKILL.md file.
-4. Open the appropriate skills directory below. Create any missing folders.
-5. Paste the copied folder into that directory, keeping the name premium-frontend-designer.
-6. Restart the coding agent or open a new conversation.
-Agent	Windows global directory (paste into File Explorer address bar)	macOS / Linux global directory
-Codex	%USERPROFILE%\.agents\skills	~/.agents/skills/
-Antigravity App / CLI	%USERPROFILE%\.agents\skills	~/.agents/skills/
-Standalone Antigravity IDE	%USERPROFILE%\.gemini\config\skills	~/.gemini/config/skills/
-Antigravity also supports its .gemini/config/skills global directory across surfaces. Skills in that directory take priority over same-name skills in the shared directory in the App/CLI. Avoid keeping conflicting versions. For older Antigravity IDE versions, the documented legacy directory is ~/.gemini/antigravity/skills/.
+2. Click the green **Code** button.
+3. Select **Download ZIP**.
+4. Extract the downloaded ZIP file.
+5. Locate the `premium-frontend-designer` folder.
+6. Copy the complete folder into your agent's skills directory.
 
-For project-only manual installation in either agent, copy the folder into your project's .agents/skills/ directory.
+### Windows — Codex
 
-The installed structure must look like this:
+Press `Windows + R` and enter:
+
+```text
+%USERPROFILE%\.agents\skills
+```
+
+Paste the complete skill folder there.
+
+### Windows — Antigravity
+
+Press `Windows + R` and enter:
+
+```text
+%USERPROFILE%\.gemini\config\skills
+```
+
+Paste the complete skill folder there.
+
+Create the required directories if they do not exist.
+
+### macOS and Linux
+
+Codex global skills directory:
+
+```text
+~/.agents/skills/
+```
+
+Antigravity global skills directory:
+
+```text
+~/.gemini/config/skills/
+```
+
+The final folder structure should be:
+
+```text
 skills/
 └── premium-frontend-designer/
     └── SKILL.md
-Do not paste a loose SKILL.md into the main skills directory. On Windows, enable View → Show → File name extensions to make sure the file is not named SKILL.md.txt.
-Usage
-These prompts are entered in the agent chat box, not the operating system terminal.
-OpenAI Codex
-$premium-frontend-designer Create a professional landing page for my business.
-In Codex CLI or IDE extensions, type $ or open /skills to find the skill. In the ChatGPT desktop skill picker, use @ where applicable.
-Google Antigravity
-/premium-frontend-designer Create a professional landing page for my business.
-Select the skill from the slash menu where supported, or explicitly ask the agent to use premium-frontend-designer. Check Customizations in the agent side panel if it is not visible. In Antigravity CLI, /skills reload refreshes the skill list.
-Example prompts
-Prefix any of the following with the appropriate activation command above:
+```
 
-Portfolio
-Design a distinctive developer portfolio with expressive typography, an original navigation system and responsive project showcases. Research first and explain your visual direction before coding.
-Landing page
-Build a premium website for an engineering training institution. Use industry-specific visual research, licensed assets and a clear conversion journey. Avoid generic AI design patterns.
-3D and motion
-Create a scroll-driven product landing page with purposeful 3D animation. Research suitable motion libraries, provide mobile and reduced-motion fallbacks, and test the animation under rapid and reverse scrolling.
-Redesign
-Audit my existing frontend and redesign it using a deliberate visual system. Preserve working routes, forms, backend integrations and accessibility. Verify the result in the browser.
-Verify that the skill is active
-Use the premium-frontend-designer skill. Identify the skill file you loaded and summarize its mandatory research process, anti-template rules and quality gates. Do not write code yet.
-Confirm that the agent actually loaded the skill from the installed location; a plausible summary alone is not proof. Check the skill picker or the loaded-skill indicator when available.
-Design workflow
-Stage	Expected output
-1. Understand	Audience, purpose, content and existing project constraints
-2. Research	Relevant reference sites, real source URLs and licensed design assets
-3. Design	Compared visual directions, typography, color tokens, layout and motion decisions
-4. Implement	Original, responsive frontend using the appropriate project stack
-5. Validate	Browser checks, accessibility, functional testing and performance observations
-6. Report	Actual results, remaining limitations and source references
-Research starting points
-Design area	Resources
-Typography	Fontshare, Typewolf, Fonts In Use
-Color systems	Coolors, Radix Colors, Open Props
-Icons	Material Symbols, Phosphor, Tabler
-Design inspiration	Awwwards, Land-book, Lapa Ninja
-UI components	21st.dev, Aceternity UI, Magic UI
-Motion and 3D	Motion, GSAP, Three.js, React Three Fiber
-Quality assurance	Playwright, web.dev
-These are starting points, not mandatory dependencies or endorsements. Research relevant alternatives and verify the licenses of any assets or code used.
-Update or remove the skill
-If installed using Skills CLI, check for updates and update the named global skill:
-npx skills check
-npx skills update premium-frontend-designer -g
-To uninstall the global skill:
-npx skills remove --global premium-frontend-designer
-For manual installs, replace or remove only the premium-frontend-designer folder in the chosen skills directory. Avoid deleting other skills.
-Troubleshooting
-Problem	What to do
-npx is not recognized	Install Node.js LTS, then reopen CMD or Terminal.
-Repository or skill not found	Verify the repository URL, access permissions, folder name and name in the YAML frontmatter.
-Skill not visible in Codex	Check the global/project directory and restart Codex.
-Skill not visible in Antigravity IDE	Copy the folder into .gemini/config/skills/ and check Customizations.
-Agent cannot browse	Enable supported web/browser access if available; ask it to report the research limitation instead of inventing sources.
-Animation or browser tests unavailable	Require the agent to report untested behavior and provide a verification checklist.
-Repository structure
+Restart your coding agent and activate the skill.
+
+---
+
+## 🎯 What Makes This Skill Different?
+
+| Generic AI Frontend | Premium Frontend Designer |
+|---|---|
+| Default font selection | Research-driven typography |
+| Generic purple-blue gradients | Industry-specific color palettes |
+| Repetitive three-card layouts | Original page compositions |
+| Standard navigation templates | Purpose-built navigation |
+| Unnecessary Lucide icons | Curated or custom-designed icons |
+| Repetitive fade-up animations | Purposeful motion design |
+| Excessive glassmorphism | Context-specific visual effects |
+| Generic marketing copy | Brand-specific content |
+| Fake statistics and testimonials | Authentic, verified content |
+| Immediate code generation | Design research before coding |
+| Unverified implementation | Testing and quality control |
+
+---
+
+## 🔍 Design Research Resources
+
+The skill instructs agents to explore professional design platforms and evaluate relevant resources before implementation.
+
+### Typography
+
+- [Typewolf](https://www.typewolf.com/)
+- [Fontshare](https://www.fontshare.com/)
+- [Fonts In Use](https://fontsinuse.com/)
+- [Google Fonts](https://fonts.google.com/)
+- [Adobe Fonts](https://fonts.adobe.com/)
+
+### Color Systems
+
+- [Coolors](https://coolors.co/)
+- [Color Hunt](https://colorhunt.co/)
+- [Radix Colors](https://www.radix-ui.com/colors)
+- [Open Props](https://open-props.style/)
+
+### Icons and Symbols
+
+- [Google Material Symbols](https://fonts.google.com/icons)
+- [Phosphor Icons](https://phosphoricons.com/)
+- [Tabler Icons](https://tabler.io/icons)
+- [Iconoir](https://iconoir.com/)
+
+### Professional Website Inspiration
+
+- [Awwwards](https://www.awwwards.com/)
+- [Land-book](https://land-book.com/)
+- [Lapa Ninja](https://www.lapa.ninja/)
+- [SiteInspire](https://www.siteinspire.com/)
+- [Mobbin](https://mobbin.com/)
+
+### UI Components
+
+- [21st.dev](https://21st.dev/)
+- [Aceternity UI](https://ui.aceternity.com/)
+- [Magic UI](https://magicui.design/)
+- [React Bits](https://reactbits.dev/)
+
+### Motion and 3D Animation
+
+- [Motion](https://motion.dev/)
+- [GSAP](https://gsap.com/)
+- [Three.js](https://threejs.org/)
+- [React Three Fiber](https://r3f.docs.pmnd.rs/)
+- [Spline](https://spline.design/)
+
+Resources are used for research and inspiration,
+not unauthorized copying of existing websites.
+
+---
+
+## ⚙️ How It Works
+
+```mermaid
+flowchart TD
+    A[User Request] --> B[Understand Industry and Audience]
+    B --> C[Professional Design Research]
+    C --> D[Compare Visual Directions]
+    D --> E[Create Original Design System]
+    E --> F[Audit Generic AI Patterns]
+    F --> G[Frontend Implementation]
+    G --> H[Responsive and Animation Testing]
+    H --> I[Accessibility and Performance Checks]
+    I --> J[Final Delivery]
+```
+
+The agent is instructed to work as a professional UI/UX designer before working as a frontend developer.
+
+---
+
+## 🚫 Anti-Generic Design Rules
+
+- Avoid automatic selection of Inter, Roboto and overused fonts.
+- Avoid generic purple-blue gradients.
+- Avoid repetitive three-card layouts.
+- Avoid template-based floating navigation bars.
+- Avoid unnecessary Lucide icon decorations.
+- Avoid excessive rounded corners.
+- Avoid generic marketing language.
+- Avoid repetitive fade-up animations.
+- Avoid unnecessary glassmorphism.
+- Never fabricate testimonials or statistics.
+- Require industry-specific design research.
+- Require deliberate typography and color systems.
+- Require purposeful animations and original compositions.
+- Require responsive, accessible and performance-tested layouts.
+
+Common design elements are permitted when their selection
+is justified by the project's requirements.
+
+---
+
+## 🧊 3D and Motion Design
+
+The skill supports research and implementation of:
+
+- Interactive 3D objects.
+- Cinematic backgrounds.
+- Scroll-driven storytelling.
+- Mouse-responsive animations.
+- Animated SVG illustrations.
+- Smooth page transitions.
+- Interactive product showcases.
+- Parallax effects.
+- Custom micro-interactions.
+- WebGL-based visual experiences.
+
+Animations must be evaluated for responsiveness,
+performance, accessibility and functional reliability.
+
+---
+
+## 💡 Example Use Cases
+
+### Professional Portfolio
+
+```text
+Create a distinctive developer portfolio with editorial
+typography, original layouts and interactive transitions.
+```
+
+### Educational Platform
+
+```text
+Build a premium educational website with cinematic
+classroom visuals, accessible navigation and an
+industry-specific design system.
+```
+
+### SaaS Landing Page
+
+```text
+Create a professional SaaS landing page without generic
+gradients, repetitive feature cards or template layouts.
+```
+
+### Interactive 3D Website
+
+```text
+Design an immersive product website with scroll-controlled
+3D animations using appropriate motion libraries.
+
+Test the animations across desktop and mobile devices.
+```
+
+Activate the skill before submitting these prompts.
+
+---
+
+## 🧪 Verify Your Installation
+
+Run the following prompt in Codex or Antigravity:
+
+```text
+Read the premium-frontend-designer SKILL.md.
+
+Report its file location, mandatory research workflow,
+prohibited design patterns and quality-control requirements.
+
+Do not write any code yet.
+```
+
+If the agent cannot locate the skill, verify the installation
+directory and restart the application.
+
+---
+
+## 🔄 Update the Skill
+
+To reinstall the latest version from GitHub:
+
+```bash
+npx skills add mishramritunjai8-max/my-agent-skills --skill premium-frontend-designer -g
+```
+
+Follow the installer prompts to replace the existing version.
+
+To list globally installed skills:
+
+```bash
+npx skills ls -g
+```
+
+### Uninstall
+
+```bash
+npx skills remove premium-frontend-designer -g
+```
+
+---
+
+## 📂 Repository Structure
+
+```text
 my-agent-skills/
-├── README.md
-└── premium-frontend-designer/
-    └── SKILL.md
-Requirements and limitations
-The skill itself is instruction-only and requires no paid API key. The coding agent, web access, development dependencies and any third-party assets or services may have their own requirements, pricing and licenses. A skill guides an agent; it does not guarantee original design, bug-free code, universal browser compatibility or successful tests. Verify the generated frontend before deployment.
-Documentation
-- Agent Skills open standard
-- Codex skills documentation
-- Antigravity skills documentation
-- Skills CLI commands
-Contributing
-Suggestions, bug reports and improvements to the research workflow, accessibility checks and design guidance are welcome through GitHub issues or pull requests. Include a reproducible prompt or example when reporting a problem. Check the repository's license and permissions before redistributing modified copies.
-Created by Mritunjai Mishra. If this skill helps your workflow, consider starring the repository.
+│
+├── premium-frontend-designer/
+│   └── SKILL.md
+│
+└── README.md
+```
+
+---
+
+## ⚠️ Requirements and Limitations
+
+- Internet access is required for live design research.
+- Browser or testing tools are recommended.
+- Results depend on the coding agent and available tools.
+- A skill guides agent behavior but cannot guarantee
+  perfect compliance or bug-free implementation.
+- External fonts, images and components must be used
+  according to their respective licenses.
+- Some external design resources may require payment.
+- This is a community project, not an official OpenAI
+  or Google product.
+
+---
+
+## 🤝 Contributing
+
+Contributions, improvements and suggestions are welcome.
+
+1. Fork the repository.
+2. Create a new branch.
+3. Improve the skill.
+4. Commit your changes.
+5. Submit a pull request.
+
+You can also open an issue to report bugs or suggest
+additional design resources.
+
+---
+
+## 📚 Official Documentation
+
+- [OpenAI Codex Skills](https://developers.openai.com/codex/skills)
+- [Google Antigravity Skills](https://antigravity.google/docs/skills/)
+- [Agent Skills Standard](https://agentskills.io/)
+- [Skills CLI](https://github.com/vercel-labs/skills)
+
+---
+
+## 👨‍💻 Author
+
+**Mritunjai Mishra**
+
+B.Tech CSE — Artificial Intelligence & Machine Learning
+
+Interested in AI engineering, frontend development,
+agentic workflows and real-world software solutions.
+
+[GitHub Profile](https://github.com/mishramritunjai8-max)
+
+---
+
+## ⭐ Support the Project
+
+If this skill helps improve your frontend development:
+
+- Star this repository.
+- Share it with other developers.
+- Suggest improvements.
+- Contribute new design resources.
+
+---
+
+<p align="center">
+  <strong>Stop generating templates. Start designing experiences.</strong>
+</p>
+
+<p align="center">
+  Built for developers who want more from AI-powered frontend development.
+</p>
